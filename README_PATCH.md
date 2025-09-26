@@ -1,0 +1,1 @@
+# Patch summary\n\n- Created/updated app/services/retrieval_utils.py\n- Patched import in app/services/hybrid_retriever.py\n- Created app/services/embeddings_cache.py\n- Patched embeddings in: ['app/services/embeddings.py', 'services/embeddings.py']\n- Created app/services/rerank.py\n- Patched OCR routing in app/main.py\n- Replaced IndexFlatL2->IndexFlatIP in 2 files
